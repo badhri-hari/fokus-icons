@@ -110,7 +110,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "io.github.badhri-hari.fokusicons"
+        applicationId = "io.github.badhri_hari.fokusicons"
         minSdk = 26
         targetSdk = 36
         versionCode = 55
