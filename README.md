@@ -7,8 +7,8 @@
 Fork of [Fokus Launcher](https://github.com/luantak/FokusLauncher)
 with **custom icon pack support**. Not affiliated with the upstream project.
 
-<a href="obtainium://addApp/?url=https://github.com/badhri-hari/fokus-icons">
-  <img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png"
+<a href="obtainium://app/%7B%22id%22%3A%22io.github.badhrihari.fokusicons%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fbadhri-hari%2Ffokus-icons%22%2C%22author%22%3A%22badhri-hari%22%2C%22name%22%3A%22Fokus%20Icons%22%7D">
+  <img src="assets/badge_obtainium.png"
        alt="Add to Obtainium" height="64">
 </a>
 
